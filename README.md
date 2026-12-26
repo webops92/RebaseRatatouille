@@ -1,2 +1,46 @@
+<!-- fallback_RebaseRatatouille_20261226084959_89486 -->
+
 # RebaseRatatouille
+
 Transforms complex Git history into a linear and simplified format for developers working in collaborative projects.
+
+RebaseRatatouille is aimed at developers who need a straightforward, dependable solution.
+
+**Highlights**
+
+- Transforms complex Git history into
+- a linear and simplified format
+- for developers working in collaborative
+
+## Key Features
+
+- Transforms complex Git history into
+- a linear and simplified format
+- for developers working in collaborative
+
+## Technology Stack
+
+- typescript
+- Standard library, minimal dependencies
+- unittest/pytest
+
+## Installation
+
+1. Clone the repository: `git clone https://github.com/SuporteMatriz/RebaseRatatouille.git`
+2. `cd RebaseRatatouille`
+3. Install in editable mode: `pip install -e .`
+
+## Configuration
+
+Runtime options can be set in the config file or overridden per call. The most commonly changed values are:
+- **timeout**: how long operations may run before failing
+- **retries**: how many times a failed operation is re-attempted
+- **cache**: where temporary results are stored
+
+## Contributing
+
+Pull requests and issue reports are both welcome. Please read the existing code style before submitting.
+
+## License
+
+Released under the MIT License — see the [LICENSE](https://github.com/SuporteMatriz/RebaseRatatouille/blob/main/LICENSE) file.
